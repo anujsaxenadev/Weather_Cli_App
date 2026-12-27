@@ -1,15 +1,28 @@
 {
-    "name": "weather-cli-app",
-    "version": "1.0.0",
-    "description": "Getting the Weather Report (Command Line Application)",
-    "main": "app.js",
-    "scripts": {
-      "test": "echo \"Error: no test specified\" && exit 1"
-    },
-    "author": "Anuj Saxena",
-    "license": "ISC",
-    "dependencies": {
-      "chalk": "^2.4.2"
-    }
+  "name": "weather-cli-app",
+  "version": "2.0.0",
+  "description": "Current weather and a 5-day forecast right in your terminal.",
+  "type": "module",
+  "main": "dist/main.js",
+  "bin": {
+    "weather": "dist/main.js"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "node --test test/*.test.ts"
+  },
+  "author": "Anuj Saxena",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
 }
-  
